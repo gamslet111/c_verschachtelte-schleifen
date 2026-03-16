@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1649147235 source:c:\users\windows\onedrive - htbluva st. pölten\fsst code blocks\verschachtelteschleifen\main.c
+	<stdlib.h>
+
+1653039139 source:c:\users\windows\onedrive - htbluva st. pölten\fsst code blocks\verschachtelteschleifen\untitled1.c
+	<stdio.h>
+	<stdlib.h>
+
+1653039190 source:c:\users\windows\onedrive - htbluva st. pölten\fsst code blocks\verschachtelteschleifen\untitled2.c
+	<stdio.h>
+	<stdlib.h>
+	"console.h"
+
+1637959200 source:c:\users\windows\onedrive - htbluva st. pölten\fsst code blocks\verschachtelteschleifen\console.c
+	"console.h"
+	<stdarg.h>
+	<termios.h>
+	<stdio.h>
+	<unistd.h>
+	<windows.h>
+	<conio.h>
+	<time.h>
+	<stdio.h>
+
+1637959200 c:\users\windows\onedrive - htbluva st. pölten\fsst code blocks\verschachtelteschleifen\console.h
+	<windows.h>
+	<conio.h>
+
